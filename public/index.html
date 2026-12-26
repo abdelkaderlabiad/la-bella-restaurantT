@@ -1913,14 +1913,14 @@ document.querySelectorAll(".drink-filter").forEach(button => {
 const adminSection = $("adminSection");
 const productForm = $("productForm");
 
-$("adminNavButton").addEventListener("click", () => {
+$("adminNavButton")?.addEventListener("click", () => {
   adminSection.classList.toggle("hidden");
   if (!adminSection.classList.contains("hidden")) {
     adminSection.scrollIntoView({ behavior: "smooth", block: "start" });
   }
 });
 
-$("adminLoginForm").addEventListener("submit", event => {
+$("adminLoginForm")?.addEventListener("submit", event => {
   event.preventDefault();
   const password = $("adminPassword");
 
